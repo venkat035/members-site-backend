@@ -1,0 +1,9 @@
+/target/
+/members-local.mv.db
+/members-local.trace.db
+/uploads/
+
+# Environment files
+.env
+.env.local
+.env.*.local
