@@ -29,8 +29,9 @@ public class SecurityConfig {
         .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
         .exceptionHandling(e -> e.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))
         .authorizeHttpRequests(a -> a
+            .requestMatchers(org.springframework.http.HttpMethod.OPTIONS, "/**").permitAll()
             .requestMatchers("/api/auth/signup", "/api/auth/login", "/api/auth/forgot-password",
-              "/api/auth/reset-password", "/api/public/**", "/api/sections").permitAll()
+              "/api/auth/reset-password", "/api/public/**", "/api/sections", "/api/sections/published").permitAll()
             .requestMatchers("/actuator/health", "/actuator/health/**").permitAll()
             .requestMatchers("/h2-console/**").permitAll()
             .requestMatchers("/uploads/**").permitAll()
@@ -48,11 +49,16 @@ public class SecurityConfig {
   @Bean PasswordEncoder passwordEncoder() { return new BCryptPasswordEncoder(); }
 
   @Bean
-  CorsConfigurationSource corsSource(@Value("${app.cors.origin}") String origin) {
+  CorsConfigurationSource corsConfigurationSource(@Value("${app.cors.origin}") String origin) {
     var c = new CorsConfiguration();
-    c.setAllowedOrigins(Arrays.stream(origin.split(","))
-        .map(String::trim).filter(value -> !value.isEmpty())
-        .map(SecurityConfig::normalizeOrigin).toList());
+    List<String> allowedOrigins = Arrays.stream(origin.split(","))
+        .map(String::trim)
+        .filter(s -> !s.isEmpty())
+        .toList();
+    if (allowedOrigins.isEmpty()) {
+      allowedOrigins = List.of("http://localhost:5173");
+    }
+    c.setAllowedOriginPatterns(allowedOrigins);
     c.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
     c.setAllowedHeaders(List.of("Authorization", "Content-Type", "Accept"));
     c.setAllowCredentials(true);
@@ -61,10 +67,5 @@ public class SecurityConfig {
     src.registerCorsConfiguration("/api/**", c);
     src.registerCorsConfiguration("/actuator/**", c);
     return src;
-  }
-
-  private static String normalizeOrigin(String origin) {
-    if (origin.equals("*")) throw new IllegalArgumentException("Wildcard CORS origins are not allowed");
-    return origin.startsWith("http://") || origin.startsWith("https://") ? origin : "https://" + origin;
   }
 }

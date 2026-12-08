@@ -42,7 +42,7 @@ public class DynamicSectionController {
 
   record ReorderRequest(List<DynamicSectionService.ReorderItem> items) {}
 
-  @GetMapping
+  @GetMapping({ "", "/published" })
   public List<DynamicSection> getPublishedSections() {
     return sectionService.getPublishedSections();
   }
