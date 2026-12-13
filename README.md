@@ -6,7 +6,7 @@ Java Spring Boot 3.2.5 / Java 21 backend API for the Krest Victory members commu
 
 - Java 21
 - Spring Boot 3.2.5 (Web, Data JPA, Security, Validation, Mail, Actuator)
-- PostgreSQL / H2 (dev)
+- H2 file database (`./data/krestdb`)
 - JWT authentication
 - AWS S3 / S3-compatible storage
 - Maven

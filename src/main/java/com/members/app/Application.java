@@ -34,7 +34,7 @@ public class Application {
     };
   }
 
-  /** Seed the file-backed local H2 database only; PostgreSQL starter data comes from db/schema.sql. */
+  /** Seed the file-backed local H2 database only. */
   @Bean
   @Profile("local")
   CommandLineRunner bootstrapLocalContent(Repos.Settings settings, Repos.Pages pages, Repos.DynamicSections sections) {
