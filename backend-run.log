@@ -1,0 +1,3769 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.members:members-api >-----------------------
+[INFO] Building members-api 0.1.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.5:run (default-cli) > test-compile @ members-api >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ members-api ---
+[INFO] Copying 3 resources from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ members-api ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ members-api ---
+[INFO] skip non existing resourceDirectory C:\Users\PC\Videos\git hub repos\members-site-backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ members-api ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 3 source files with javac [debug release 21] to target\test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.2.5:run (default-cli) < test-compile @ members-api <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.5:run (default-cli) @ members-api ---
+[INFO] Attaching agents: []
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-12-13T12:30:37.370+05:30  INFO 12980 --- [krest-victory-members-api] [           main] com.members.app.Application              : Starting Application using Java 25.0.1 with PID 12980 (C:\Users\PC\Videos\git hub repos\members-site-backend\target\classes started by PC in C:\Users\PC\Videos\git hub repos\members-site-backend)
+2026-12-13T12:30:37.374+05:30  INFO 12980 --- [krest-victory-members-api] [           main] com.members.app.Application              : The following 1 profile is active: "dev"
+2026-12-13T12:30:39.076+05:30  INFO 12980 --- [krest-victory-members-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-13T12:30:39.245+05:30  INFO 12980 --- [krest-victory-members-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 151 ms. Found 13 JPA repository interfaces.
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/C:/Users/PC/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.20/tomcat-embed-core-10.1.20.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-12-13T12:30:41.594+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-13T12:30:41.624+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-13T12:30:41.625+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-12-13T12:30:41.790+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-13T12:30:41.791+05:30  INFO 12980 --- [krest-victory-members-api] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4282 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-13T12:30:42.030+05:30  INFO 12980 --- [krest-victory-members-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-13T12:30:42.812+05:30  INFO 12980 --- [krest-victory-members-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:membersdb user=SA
+2026-12-13T12:30:42.816+05:30  INFO 12980 --- [krest-victory-members-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-13T12:30:42.855+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:membersdb'
+2026-12-13T12:30:43.545+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-13T12:30:43.763+05:30  INFO 12980 --- [krest-victory-members-api] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-12-13T12:30:44.082+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-13T12:30:44.907+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-13T12:30:45.049+05:30  WARN 12980 --- [krest-victory-members-api] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-13T12:30:47.952+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    drop table if exists audit_logs cascade 
+Hibernate: 
+    drop table if exists bank_accounts cascade 
+Hibernate: 
+    drop table if exists dynamic_sections cascade 
+Hibernate: 
+    drop table if exists packages cascade 
+Hibernate: 
+    drop table if exists pages cascade 
+Hibernate: 
+    drop table if exists password_reset_tokens cascade 
+Hibernate: 
+    drop table if exists posts cascade 
+Hibernate: 
+    drop table if exists site_settings cascade 
+Hibernate: 
+    drop table if exists transactions cascade 
+Hibernate: 
+    drop table if exists transfers cascade 
+Hibernate: 
+    drop table if exists users cascade 
+Hibernate: 
+    drop table if exists wallets cascade 
+Hibernate: 
+    drop table if exists withdrawal_requests cascade 
+Hibernate: 
+    create table audit_logs (
+        created_at timestamp(6) with time zone not null,
+        entity_id bigint,
+        id bigint generated by default as identity,
+        user_id varchar(30),
+        ip_address varchar(45),
+        entity_type varchar(50),
+        action varchar(100) not null,
+        new_values text,
+        old_values text,
+        user_agent text,
+        primary key (id)
+    )
+Hibernate: 
+    create table bank_accounts (
+        created_at timestamp(6) with time zone,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) with time zone,
+        ifsc_code varchar(20) not null,
+        status varchar(20) not null check (status in ('PENDING','APPROVED','BLOCKED','REJECTED')),
+        user_id varchar(30) not null,
+        account_holder_name varchar(120) not null,
+        bank_name varchar(120) not null,
+        branch_name varchar(120),
+        account_number varchar(200) not null,
+        rejection_reason text,
+        primary key (id)
+    )
+Hibernate: 
+    create table dynamic_sections (
+        is_system boolean not null,
+        published boolean not null,
+        sort_order integer not null,
+        created_at timestamp(6) with time zone,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) with time zone,
+        type varchar(30) not null check (type in ('HERO_BANNER','COMPANY_INTRO','PACKAGES','REFERRAL_INFO','LEVEL_INCOME','BONANZA_INFO','SUCCESS_STORIES','ANNOUNCEMENTS','CONTACT_INFO','FOOTER','CONTENT','CUSTOM')),
+        title varchar(160) not null,
+        banner_url varchar(500),
+        image_url varchar(500),
+        content text,
+        description text,
+        primary key (id)
+    )
+Hibernate: 
+    create table packages (
+        active boolean not null,
+        sort_order integer not null,
+        id bigint generated by default as identity,
+        price_label varchar(40),
+        title varchar(120) not null,
+        image_url varchar(500),
+        description text,
+        primary key (id)
+    )
+Hibernate: 
+    create table pages (
+        published boolean not null,
+        sort_order integer not null,
+        id bigint generated by default as identity,
+        slug varchar(40) not null unique,
+        title varchar(120) not null,
+        body text,
+        primary key (id)
+    )
+Hibernate: 
+    create table password_reset_tokens (
+        created_at timestamp(6) with time zone not null,
+        expires_at timestamp(6) with time zone not null,
+        id bigint generated by default as identity,
+        used_at timestamp(6) with time zone,
+        user_id varchar(30) not null,
+        token_hash varchar(64) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table posts (
+        published boolean not null,
+        created_at timestamp(6) with time zone,
+        id bigint generated by default as identity,
+        title varchar(160) not null,
+        image_url varchar(500),
+        body text,
+        primary key (id)
+    )
+Hibernate: 
+    create table site_settings (
+        name varchar(40) not null,
+        val text,
+        primary key (name)
+    )
+Hibernate: 
+    create table transactions (
+        amount numeric(19,2) not null,
+        balance_after numeric(19,2) not null,
+        created_at timestamp(6) with time zone not null,
+        id bigint generated by default as identity,
+        type varchar(10) not null check (type in ('CREDIT','DEBIT')),
+        user_id varchar(30) not null,
+        reference_id varchar(100),
+        description text,
+        primary key (id)
+    )
+Hibernate: 
+    create table transfers (
+        amount numeric(19,2) not null,
+        completed_at timestamp(6) with time zone,
+        created_at timestamp(6) with time zone,
+        id bigint generated by default as identity,
+        status varchar(20) not null check (status in ('PENDING','COMPLETED','FAILED','REJECTED')),
+        from_user_id varchar(30) not null,
+        to_user_id varchar(30) not null,
+        reference_id varchar(100) unique,
+        description text,
+        primary key (id)
+    )
+Hibernate: 
+    create table users (
+        active boolean default true not null,
+        created_at timestamp(6) with time zone,
+        id bigint generated by default as identity,
+        role varchar(10) not null,
+        user_id varchar(30) not null unique,
+        display_name varchar(60),
+        password_hash varchar(100) not null,
+        email varchar(120),
+        primary key (id)
+    )
+Hibernate: 
+    create table wallets (
+        balance numeric(19,2) not null,
+        created_at timestamp(6) with time zone,
+        id bigint generated by default as identity,
+        updated_at timestamp(6) with time zone not null,
+        user_id varchar(30) not null unique,
+        primary key (id)
+    )
+Hibernate: 
+    create table withdrawal_requests (
+        amount numeric(19,2) not null,
+        bank_account_id bigint,
+        created_at timestamp(6) with time zone,
+        id bigint generated by default as identity,
+        processed_at timestamp(6) with time zone,
+        status varchar(20) not null check (status in ('PENDING','APPROVED','REJECTED','PAID')),
+        user_id varchar(30) not null,
+        admin_notes text,
+        rejection_reason text,
+        primary key (id)
+    )
+2026-12-13T12:30:48.187+05:30  INFO 12980 --- [krest-victory-members-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-13T12:30:49.140+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-13T12:30:52.167+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-12-13T12:30:52.282+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@78d72c9b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@22d82fe8, org.springframework.security.web.context.SecurityContextHolderFilter@4d2dc60, org.springframework.security.web.header.HeaderWriterFilter@531bffd, org.springframework.web.filter.CorsFilter@2175111e, org.springframework.security.web.authentication.logout.LogoutFilter@6701fe26, com.members.app.JwtFilter@4a0e3bd, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1107cbd8, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2be9425f, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@74c74c99, org.springframework.security.web.session.SessionManagementFilter@6f96d39f, org.springframework.security.web.access.ExceptionTranslationFilter@2f3a3fec, org.springframework.security.web.access.intercept.AuthorizationFilter@142422a4]
+2026-12-13T12:30:52.880+05:30  INFO 12980 --- [krest-victory-members-api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-12-13T12:30:52.901+05:30  INFO 12980 --- [krest-victory-members-api] [           main] com.members.app.Application              : Started Application in 16.441 seconds (process running for 17.503)
+2026-12-13T12:31:05.394+05:30  INFO 12980 --- [krest-victory-members-api] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-13T12:31:05.394+05:30  INFO 12980 --- [krest-victory-members-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-13T12:31:05.398+05:30  INFO 12980 --- [krest-victory-members-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    insert 
+    into
+        users
+        (active, created_at, display_name, email, password_hash, role, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    select
+        au1_0.id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    insert 
+    into
+        users
+        (active, created_at, display_name, email, password_hash, role, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    insert 
+    into
+        users
+        (active, created_at, display_name, email, password_hash, role, user_id, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    insert 
+    into
+        wallets
+        (balance, created_at, updated_at, user_id, id) 
+    values
+        (?, ?, ?, ?, default)
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        ss1_0.name,
+        ss1_0.val 
+    from
+        site_settings ss1_0
+Hibernate: 
+    select
+        ds1_0.id,
+        ds1_0.banner_url,
+        ds1_0.content,
+        ds1_0.created_at,
+        ds1_0.description,
+        ds1_0.image_url,
+        ds1_0.is_system,
+        ds1_0.published,
+        ds1_0.sort_order,
+        ds1_0.title,
+        ds1_0.type,
+        ds1_0.updated_at 
+    from
+        dynamic_sections ds1_0 
+    where
+        ds1_0.published 
+    order by
+        ds1_0.sort_order
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=? for update
+Hibernate: 
+    select
+        w1_0.id,
+        w1_0.balance,
+        w1_0.created_at,
+        w1_0.updated_at,
+        w1_0.user_id 
+    from
+        wallets w1_0 
+    where
+        w1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.from_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        t1_0.id,
+        t1_0.amount,
+        t1_0.completed_at,
+        t1_0.created_at,
+        t1_0.description,
+        t1_0.from_user_id,
+        t1_0.reference_id,
+        t1_0.status,
+        t1_0.to_user_id 
+    from
+        transfers t1_0 
+    where
+        t1_0.to_user_id=? 
+    order by
+        t1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.active,
+        au1_0.created_at,
+        au1_0.display_name,
+        au1_0.email,
+        au1_0.password_hash,
+        au1_0.role,
+        au1_0.user_id 
+    from
+        users au1_0 
+    where
+        au1_0.user_id=?
+Hibernate: 
+    select
+        wr1_0.id,
+        wr1_0.admin_notes,
+        wr1_0.amount,
+        wr1_0.bank_account_id,
+        wr1_0.created_at,
+        wr1_0.processed_at,
+        wr1_0.rejection_reason,
+        wr1_0.status,
+        wr1_0.user_id 
+    from
+        withdrawal_requests wr1_0 
+    where
+        wr1_0.user_id=? 
+    order by
+        wr1_0.created_at desc
