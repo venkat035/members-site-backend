@@ -7,12 +7,15 @@ import java.util.Base64;
 import javax.crypto.Cipher;
 import javax.crypto.spec.GCMParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 /** Encrypts bank account numbers at rest. Production must keep the key stable and secret. */
 @Service
 public class BankDataCrypto {
+  private static final Logger log = LoggerFactory.getLogger(BankDataCrypto.class);
   private static final String VERSION = "v1:";
   private static final int NONCE_SIZE = 12;
   private static final int TAG_BITS = 128;
@@ -20,11 +23,14 @@ public class BankDataCrypto {
   private final SecureRandom random = new SecureRandom();
 
   public BankDataCrypto(@Value("${app.bank.encryption-key}") String base64Key) {
+    boolean fromEnv = System.getenv("BANK_DATA_ENCRYPTION_KEY") != null;
     try {
       byte[] raw = Base64.getDecoder().decode(base64Key);
       if (raw.length != 32) throw new IllegalArgumentException("decoded to " + raw.length + " bytes, expected exactly 32");
       key = new SecretKeySpec(raw, "AES");
+      log.info("Bank encryption key loaded from {} (decoded {} bytes)", fromEnv ? "environment variable BANK_DATA_ENCRYPTION_KEY" : "default fallback", raw.length);
     } catch (IllegalArgumentException ex) {
+      log.error("Bank encryption key failed to load from {}", fromEnv ? "environment variable BANK_DATA_ENCRYPTION_KEY" : "default fallback");
       throw new IllegalStateException(
           "Invalid BANK_DATA_ENCRYPTION_KEY: must be standard Base64 encoding of exactly 32 random bytes "
           + "(44 characters including '=' padding). Generate one with: openssl rand -base64 32 "
