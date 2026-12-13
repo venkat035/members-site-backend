@@ -1,6 +1,7 @@
 /target/
 /members-local.mv.db
 /members-local.trace.db
+/data/
 /uploads/
 
 # Environment files

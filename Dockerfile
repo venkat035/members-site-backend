@@ -17,11 +17,14 @@ RUN addgroup -g 1000 -S appgroup && \
 
 COPY --from=build /app/target/*.jar app.jar
 
-RUN chown -R appuser:appgroup /app
+RUN mkdir -p /app/data /app/uploads && \
+    chown -R appuser:appgroup /app
 USER appuser
 
 EXPOSE 8080
 
 ENV JAVA_TOOL_OPTIONS="-XX:MaxRAMPercentage=65.0 -XX:InitialRAMPercentage=25.0 -XX:+UseSerialGC"
+# H2 file database profile for Render testing (PostgreSQL disabled for now)
+ENV SPRING_PROFILES_ACTIVE=render
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
