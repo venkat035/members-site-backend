@@ -22,10 +22,13 @@ public class BankDataCrypto {
   public BankDataCrypto(@Value("${app.bank.encryption-key}") String base64Key) {
     try {
       byte[] raw = Base64.getDecoder().decode(base64Key);
-      if (raw.length != 32) throw new IllegalArgumentException("Expected 32 bytes");
+      if (raw.length != 32) throw new IllegalArgumentException("decoded to " + raw.length + " bytes, expected exactly 32");
       key = new SecretKeySpec(raw, "AES");
     } catch (IllegalArgumentException ex) {
-      throw new IllegalStateException("BANK_DATA_ENCRYPTION_KEY must be Base64 for exactly 32 random bytes", ex);
+      throw new IllegalStateException(
+          "Invalid BANK_DATA_ENCRYPTION_KEY: must be standard Base64 encoding of exactly 32 random bytes "
+          + "(44 characters including '=' padding). Generate one with: openssl rand -base64 32 "
+          + "and set it as the BANK_DATA_ENCRYPTION_KEY environment variable. Cause: " + ex.getMessage(), ex);
     }
   }
 
