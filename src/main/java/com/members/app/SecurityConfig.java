@@ -53,6 +53,7 @@ public class SecurityConfig {
     var c = new CorsConfiguration();
     List<String> allowedOrigins = Arrays.stream(origin.split(","))
         .map(String::trim)
+        .map(s -> s.replaceAll("/+$", ""))
         .filter(s -> !s.isEmpty())
         .toList();
     if (allowedOrigins.isEmpty()) {
